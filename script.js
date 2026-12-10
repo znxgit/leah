@@ -1,4 +1,4 @@
-const START_DATE = "2026-11-01T05:47:00+03:00";
+const START_DATE = "2026-11-01T05:47";
 
 const SFX_VOLUME = 0.04;
 
