@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leah</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Pacifico&family=Patrick+Hand&display=swap"
+      rel="stylesheet" />
+    <link rel="icon" href="https://i.imgur.com/YuEbLHa.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="intro">
+      <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="seal"></div>
+        <div class="to">For Leah</div>
+      </div>
+      <p class="tap">tap the envelope to open :3</p>
+    </div>
+
+    <main id="site" class="hidden">
+      <header class="hero">
+        <h1>For Leah <img src="bow.png" alt="" /></h1>
+        <div id="counter" class="counter" hidden></div>
+      </header>
+
+      <section class="paper letter reveal">
+        <span class="tape t1"></span><span class="tape t2"></span>
+        <h2>To my sweet girl,</h2>
+        <p>
+          I have been thinking about how lucky I am to have met you, someone so
+          sweet, so kind, so hardworking, and most of all, so incredibly
+          beautiful.
+        </p>
+        <p>
+          The way you care, the way you always work so hard, and how you always
+          put everyone else before yourself, it makes me admire you so deeply.
+        </p>
+        <p>
+          From the moment we met that day, there was something about you that
+          stayed with me, something that is hard to find in most people. I felt
+          a special connection with you from the start.
+        </p>
+        <p>
+          The more I got to know you, the more I realized that you are my
+          person. The way we think, the way we go about most things, our
+          choices, our humour, our silliness, all of it just made me feel closer
+          to you.
+        </p>
+        <p>
+          I adore all of you, your kindness, your sweetness, your strength, your
+          emotions, your weakness, your little cute moments, the way you are so
+          effortlessly pretty all the time. I love every small detail about you.
+        </p>
+        <p>
+          I want you to know how grateful I am for you, Leah. I value you. I
+          value your presence, your energy, and I want that in my life forever.
+          I really want to build something special with you.
+        </p>
+        <p class="sign">Yours forever,<br />Zain</p>
+        <span class="ps">p.s. keep scrolling...</span>
+      </section>
+
+      <section class="reveal">
+        <h2 class="title">Our Journey So Far</h2>
+        <div class="timeline">
+          <div class="tl">
+            <h3>The Day We Met</h3>
+            <p>
+              I can't imagine how different my life would be if I hadn't went up
+              to you that day.
+            </p>
+          </div>
+          <div class="tl">
+            <h3>With You In VRChat</h3>
+            <p>
+              The first time we spent time together in VRChat, everything felt
+              so special.
+            </p>
+          </div>
+          <div class="tl">
+            <h3>Our First Date</h3>
+            <p>
+              Even through the distance, with you it was the most percfect first
+              date ever.
+            </p>
+          </div>
+          <div class="tl">
+            <h3>Me Being Sick</h3>
+            <p>
+              You were there for me through it all, and you took care of me, I
+              couldn't be more grateful.
+            </p>
+          </div>
+          <div class="tl">
+            <h3>And Finally Today</h3>
+            <p>
+              I finally get to do what I have been wanting to do for a long time
+              :3
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal cards-wrap">
+        <h2 class="title">Ten Things I Love About You</h2>
+        <div class="cards" id="reasons"></div>
+      </section>
+
+      <section class="reveal">
+        <h2 class="title">Some Of My Favorite Moments With You</h2>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <section class="finale reveal">
+        <p class="note c big">one last surprise...</p>
+        <button class="surprise" id="surpriseBtn">click here!</button>
+        <img src="footer.png" alt="" class="footer" />
+      </section>
+    </main>
+
+    <div class="floating"></div>
+    <audio id="bgm" src="bg.mp3" loop preload="auto"></audio>
+    <audio id="yesAudio" src="yes.mp3"></audio>
+    <audio id="noAudio" src="no.mp3"></audio>
+    <button class="music" id="musicBtn">music: off</button>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup" role="dialog" aria-modal="true">
+      <button class="x" id="closeBtn" aria-label="Close">&times;</button>
+      <h2>May I officially be your boyfriend?</h2>
+      <p id="popupMsg"></p>
+      <div class="btns">
+        <button class="yes" id="yesBtn">Yes</button>
+        <button class="no" id="noBtn">No</button>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+      <button class="lb lbp" aria-label="Previous">&lsaquo;</button>
+      <img id="lbImg" src="" alt="" />
+      <button class="lb lbn" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="response" id="response">
+      <img id="respImg" src="" alt="" />
+      <h2 id="respText"></h2>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
